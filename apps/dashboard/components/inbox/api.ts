@@ -174,8 +174,6 @@ export function workspaceAiOwnershipNotice(
   switch (conversation.workspaceAiBlockReason) {
     case "assigned_to_human":
       return "Manion AI is enabled. This conversation is assigned to a teammate."
-    case "human_takeover":
-      return "Manion AI is enabled. Your team took over this conversation."
     case "spam":
       return "Manion AI does not reply to spam conversations."
     default:

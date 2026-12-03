@@ -120,7 +120,7 @@ describe("effective workspace AI ownership", () => {
       workspaceAiBlockReason: "human_takeover",
     }
     expect(effectiveAiHandler(takenOver, true)).toBe("human")
-    expect(workspaceAiOwnershipNotice(takenOver)).toContain("took over")
+    expect(workspaceAiOwnershipNotice(takenOver)).toBeNull()
     expect(
       effectiveAiHandler(
         {

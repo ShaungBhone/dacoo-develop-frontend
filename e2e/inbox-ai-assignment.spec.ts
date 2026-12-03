@@ -193,9 +193,11 @@ test("workspace settings control AI and Inbox keeps human assignment", async ({
     page.getByRole("button", { name: "Take over", exact: true })
   ).toHaveCount(0)
   expect(takenOver).toBe(true)
-  await expect(page.getByRole("status")).toContainText(
-    "Your team took over this conversation"
-  )
+  await expect(
+    page.getByText("Manion AI is enabled. Your team took over this conversation.", {
+      exact: true,
+    })
+  ).toHaveCount(0)
   await page.getByRole("button", { name: "More conversation options" }).click()
   await expect(
     page.getByRole("menuitem", { name: "Assign to AI" })
