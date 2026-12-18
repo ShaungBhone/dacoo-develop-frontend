@@ -27,6 +27,6 @@
     "test:e2e": "node ./node_modules/@playwright/test/cli.js test"
   },
   "devDependencies": {
-    "@playwright/test": "^1.59.1"
+    "@playwright/test": "^1.66.1"
   }
 }
